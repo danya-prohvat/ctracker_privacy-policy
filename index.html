@@ -72,8 +72,8 @@
 
 <h1>Privacy Policy for Calorie Counter &amp; Food Log</h1>
 
-<p class="last-updated"><strong>Effective Date:</strong> September 20, 2026</p>
-<p class="last-updated"><strong>Last Updated:</strong> September 20, 2026</p>
+<p class="last-updated"><strong>Effective Date:</strong> December 26, 2026</p>
+<p class="last-updated"><strong>Last Updated:</strong> December 26, 2026</p>
 
 <h2>1. Introduction</h2>
 <p>
@@ -84,26 +84,29 @@
 
 <h2>2. Information Stored on Your Device</h2>
 
-<h3>2.1 Food and Nutrition Data</h3>
+<h3>2.1 Food, Nutrition and Weight Data</h3>
 <p>The following data is stored on your device using a local database:</p>
 <ul>
     <li><strong>Food Library:</strong> Products you create, including names, nutrition values per 100 g/ml, and optional barcodes</li>
     <li><strong>Food Diary:</strong> Logged entries with quantities, dates, and their calorie, macronutrient, and micronutrient values</li>
+    <li><strong>Saved Meals:</strong> Sets of foods you save to log again</li>
+    <li><strong>Weight Log:</strong> Weigh-ins you enter in the App</li>
     <li><strong>Goals and Settings:</strong> Calorie, macro, and nutrient goals, enabled nutrients, unit system, language, notification and sync preferences</li>
-    <li><strong>Usage Data:</strong> Counters and flags used by the App itself, such as the barcode scan counter, onboarding status, and Premium status — all stored locally</li>
+    <li><strong>Usage Data:</strong> Counters and flags used by the App itself, such as the barcode scan counter, onboarding status, and Premium status — stored on your device and, if iCloud sync is on, partly in your own iCloud</li>
 </ul>
 <p>
-    <strong>Important:</strong> We do not operate any servers. Your food and nutrition data is never transmitted to us, and we
+    <strong>Important:</strong> We do not operate any servers. Your food, nutrition and weight data is never transmitted to us, and we
     have no access to it. It is stored on your device and, if you enable iCloud sync, in your own private iCloud storage
     (see Section 3).
 </p>
 
-<h3>2.2 Onboarding and Goal Calculator Inputs</h3>
+<h3>2.2 Your Answers About Yourself</h3>
 <p>
-    During onboarding and in the goal calculator, the App may ask for your sex, age, height, weight, activity level, and target
-    weight. These answers are used only momentarily on your device to calculate your calorie and macro goals.
-    <strong>They are not saved and not transmitted anywhere.</strong> Only the resulting goals and your unit system preference
-    are stored.
+    During onboarding and in the goal calculator, the App may ask for your sex, age, height, weight, activity level, goal and
+    target weight, the pace you prefer, what makes it hard for you to keep a diary, your diet, the nutrients you care about,
+    and reminder times. The App uses these answers on your device to calculate your calorie and macro goals and to choose what
+    to show you. They are saved so that you do not have to enter them again: on your device and, if iCloud sync is on, in your
+    own private iCloud storage. <strong>We do not receive them.</strong> "Delete all data" in the App settings erases them.
 </p>
 
 <h3>2.3 What We Do NOT Collect</h3>
@@ -112,24 +115,42 @@
     <li>Location data</li>
     <li>Contact lists</li>
     <li>Photos or media — the camera is used only for live barcode detection, and no photos or video are ever captured or stored</li>
-    <li>Health data from HealthKit or any health APIs</li>
+    <li>Your health data — if you turn on Apple Health, the App works with it on your device only (see Section 4), and we never receive it</li>
     <li>Account credentials — the App has no accounts or sign-in</li>
 </ul>
 
 <h2>3. iCloud Sync</h2>
 <p>
-    The App can sync your data (food library, diary, goals, and settings) across your devices using iCloud. This sync is enabled
+    The App can sync your data (food library, diary, saved meals, weigh-ins you enter, goals, your answers, and settings) across your devices using iCloud. This sync is enabled
     by default and can be turned off at any time in the App settings.
 </p>
 <ul>
     <li>Synced data is stored in a <strong>private iCloud database associated with your own Apple ID</strong>, operated by Apple</li>
     <li>Only you and your own devices can access this data; the developer has no access to it</li>
     <li>iCloud storage and transmission are handled by Apple and governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a></li>
+    <li>Data the App reads from Apple Health is not synced (see Section 4)</li>
     <li>If iCloud is unavailable or you are not signed in, the App works with local-only storage</li>
     <li>Deleting data in the App also removes it from iCloud sync</li>
 </ul>
 
-<h2>4. Barcode Scanning and Open Food Facts</h2>
+<h2>4. Apple Health</h2>
+<p>
+    The App can work with Apple Health (HealthKit). This is <strong>optional and off by default</strong>. It starts only after
+    you turn it on in the App settings and allow access in the system window that Apple shows.
+</p>
+<ul>
+    <li><strong>What the App writes to Apple Health:</strong> calories, macronutrients, vitamins, minerals and other nutrients of the food you log, and the weigh-ins you enter</li>
+    <li><strong>What the App reads from Apple Health:</strong> body weight, to show your progress, and active energy, to adjust your daily calorie budget</li>
+    <li><strong>Where it stays:</strong> weight and active energy read from Apple Health are kept in a file on your device. The App does not put them in iCloud or in device backups, and does not send them to us or to anyone else. If you enter or confirm a weight in the App yourself, it is saved as your own entry</li>
+    <li><strong>What it is never used for:</strong> we do not use Apple Health data for advertising, marketing or data mining, we do not sell it, and we do not share it with third parties</li>
+</ul>
+<p>
+    You can turn this off at any time in the App settings, or change permissions in the Settings app of your device under
+    Privacy &amp; Security → Health. Turning it off does not remove what the App has already saved to Apple Health. While it is
+    on, "Delete all data" in the App also removes the entries the App saved to Apple Health; data from other apps is not touched.
+</p>
+
+<h2>5. Barcode Scanning and Open Food Facts</h2>
 <p>When you scan a product barcode:</p>
 <ul>
     <li><strong>Barcode recognition happens entirely on your device</strong> using the camera. No images or video ever leave your device</li>
@@ -138,55 +159,45 @@
     <li>Retrieved data only prefills a product form and is stored only if you choose to save it</li>
 </ul>
 <p>
+    The App also has a built-in list of everyday foods based on USDA FoodData Central. Searching it works on your device and
+    sends nothing over the internet.
+</p>
+<p>
     Scanning requires an internet connection for the lookup step. Open Food Facts' data practices are governed by the privacy
     policy of <a href="https://world.openfoodfacts.org">Open Food Facts</a>.
 </p>
 
-<h2>5. Information Collected by Third-Party Services</h2>
-<p>The App integrates third-party services that may collect certain data as described below:</p>
+<h2>6. Information Collected by Third-Party Services</h2>
+<p>The App integrates one third-party service that collects data:</p>
 
-<h3>5.1 Google AdMob (Advertising)</h3>
-<p>
-    The free version of the App displays advertisements provided by Google AdMob, including banner ads and rewarded ads.
-    AdMob may collect the following data to serve and personalize advertisements:
-</p>
-<ul>
-    <li><strong>Device Identifier (IDFA/Advertising ID):</strong> Used to deliver relevant ads and measure ad performance</li>
-    <li><strong>Advertising Data:</strong> Information about advertisements you have viewed or interacted with</li>
-    <li><strong>Device Information:</strong> Device model, operating system version, screen size, and network type</li>
-    <li><strong>IP Address:</strong> Used for approximate geographic targeting of advertisements</li>
-</ul>
-<p>
-    AdMob's data collection is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
-    Premium users do not see advertisements, and AdMob does not collect data from Premium users.
-</p>
-
-<h3>5.2 RevenueCat (Subscription Management)</h3>
+<h3>6.1 RevenueCat (Purchase Management)</h3>
 <p>We use RevenueCat to manage Premium subscriptions and in-app purchases. RevenueCat may collect:</p>
 <ul>
-    <li><strong>Anonymous User ID:</strong> A randomly generated identifier (not linked to your personal identity)</li>
+    <li><strong>User ID:</strong> If you are signed in to iCloud, an identifier that iCloud assigns to you for this App only, so that Premium works on all your devices. Otherwise, a randomly generated identifier. It does not contain your name, email or Apple Account address, and it is used even if iCloud sync is turned off in the App</li>
     <li><strong>Purchase History:</strong> Subscription status, transaction dates, and product identifiers</li>
-    <li><strong>Device Information:</strong> Device model and operating system version</li>
+    <li><strong>Premium Screen Views:</strong> The fact that the Premium offer was shown and from which part of the App it was opened. We use this to understand how the offer works</li>
+    <li><strong>Device Information:</strong> Device model, operating system and App version, and technical data of an internet request, such as the IP address</li>
 </ul>
 <p>
-    RevenueCat does not collect your name, email, or any personal identification information.
+    RevenueCat does not receive your name, email, food diary, weight or health data.
     RevenueCat's data practices are described in their <a href="https://www.revenuecat.com/privacy">Privacy Policy</a>.
 </p>
 
-<h2>6. App Tracking Transparency (iOS)</h2>
+<h2>7. Advertising and Tracking</h2>
 <p>
-    On iOS devices, the App requests your permission to track your activity across other companies' apps and websites
-    through Apple's App Tracking Transparency (ATT) framework. This prompt appears before any advertisements are shown.
+    Starting with version 1.1, the App <strong>shows no advertisements, contains no advertising services and does not track
+    you</strong> across other companies' apps and websites. It does not use your device's advertising identifier.
 </p>
-<ul>
-    <li><strong>If you choose "Allow":</strong> AdMob may use your device's advertising identifier to deliver personalized ads. This may result in more relevant advertisements</li>
-    <li><strong>If you choose "Ask App Not to Track":</strong> AdMob will not use your advertising identifier for cross-app tracking. You will still see advertisements in the free version, but they may be less relevant to your interests</li>
-</ul>
 <p>
-    You can change your tracking preference at any time in your device settings under Settings → Privacy &amp; Security → Tracking.
+    <strong>Earlier versions (1.0.2 and older)</strong> show advertisements from Google AdMob to users without Premium. In those
+    versions AdMob may collect the device identifier, information about the advertisements you see, device information and the
+    IP address, as described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. They ask for your
+    permission to track through Apple's App Tracking Transparency window; you can change your answer in your device settings
+    under Privacy &amp; Security → Tracking. Updating to version 1.1 or later removes AdMob from the App.
 </p>
 
-<h2>7. Summary of Data Collection</h2>
+<h2>8. Summary of Data Collection</h2>
+<p>This table describes version 1.1 and later.</p>
 <table>
     <tr>
         <th>Data Type</th>
@@ -196,8 +207,15 @@
         <th>Used for Tracking</th>
     </tr>
     <tr>
-        <td>Food &amp; Nutrition Data</td>
-        <td>Stored locally / your own iCloud</td>
+        <td>Food, Nutrition, Weight &amp; Your Answers</td>
+        <td>Nobody: stored on your device / in your own iCloud</td>
+        <td>App functionality</td>
+        <td>No</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Apple Health Data (if you turn it on)</td>
+        <td>Nobody: stays on your device</td>
         <td>App functionality</td>
         <td>No</td>
         <td>No</td>
@@ -210,36 +228,36 @@
         <td>No</td>
     </tr>
     <tr>
-        <td>Device ID (IDFA)</td>
-        <td>Google AdMob</td>
-        <td>Advertising</td>
+        <td>User ID</td>
+        <td>RevenueCat</td>
+        <td>Premium on all your devices</td>
+        <td>Yes, to an identifier for this App</td>
         <td>No</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
-        <td>Advertising Data</td>
-        <td>Google AdMob</td>
-        <td>Advertising</td>
-        <td>No</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td>Purchase History</td>
         <td>RevenueCat</td>
         <td>Subscription management</td>
+        <td>Yes, to the same identifier</td>
         <td>No</td>
+    </tr>
+    <tr>
+        <td>Premium Screen Views</td>
+        <td>RevenueCat</td>
+        <td>Analytics</td>
+        <td>Yes, to the same identifier</td>
         <td>No</td>
     </tr>
     <tr>
         <td>Crash Data</td>
-        <td>Platform services</td>
+        <td>Apple, if you agreed in your device settings to share it with developers</td>
         <td>App stability</td>
         <td>No</td>
         <td>No</td>
     </tr>
 </table>
 
-<h2>8. Camera Access</h2>
+<h2>9. Camera Access</h2>
 <p>The App requests access to your device camera solely for barcode scanning:</p>
 <ul>
     <li><strong>Purpose:</strong> To recognize product barcodes in real time, directly on your device</li>
@@ -248,74 +266,75 @@
     <li><strong>User Control:</strong> If you deny camera access, the scanner is unavailable, but the App remains fully functional — you can add foods manually. Camera permission can be revoked at any time in your device settings</li>
 </ul>
 
-<h2>9. Data Storage and Security</h2>
+<h2>10. Data Storage and Security</h2>
 <p>
-    Your food and nutrition data is stored locally on your device using a local database. If iCloud sync is enabled, synced data
+    Your food, nutrition and weight data is stored locally on your device using a local database. If iCloud sync is enabled, synced data
     is encrypted and stored by Apple in your private iCloud database according to Apple's security practices. Since we do not
     operate servers and do not collect your food data, your information remains under your control at all times.
 </p>
 <p>
-    Data collected by third-party services (AdMob, RevenueCat) is stored and secured according to their respective
-    security practices and privacy policies.
+    Data collected by RevenueCat is stored and secured according to its security practices and privacy policy.
 </p>
 
-<h2>10. Data Sharing</h2>
+<h2>11. Data Sharing</h2>
 <p>We do not sell your personal data to any third party.</p>
 <p>Data may be shared in the following limited circumstances:</p>
 <ul>
-    <li><strong>Third-party advertising:</strong> AdMob receives device identifiers and advertising data for ad delivery (free tier only)</li>
-    <li><strong>Subscription management:</strong> RevenueCat receives anonymous purchase data to manage your Premium access</li>
+    <li><strong>Subscription management:</strong> RevenueCat receives the data listed in Section 6 to manage your Premium access</li>
     <li><strong>Barcode lookup:</strong> Open Food Facts receives the barcode numbers you scan in order to return product data</li>
     <li><strong>iCloud sync:</strong> Apple stores your synced data in your own private iCloud database (if sync is enabled)</li>
+    <li><strong>Apple Health:</strong> If you turn it on, the App saves your entries to Apple Health on your device. Other apps can read them only with your permission</li>
     <li><strong>Legal requirements:</strong> We may disclose information if required by law or valid legal process</li>
 </ul>
 
-<h2>11. Your Rights and Choices</h2>
+<h2>12. Your Rights and Choices</h2>
 <ul>
-    <li><strong>Delete your data:</strong> Use "Delete all data" in the App settings to erase your food library, diary, and history — deletions also propagate to iCloud sync. Uninstalling the App deletes all local data</li>
+    <li><strong>Delete your data:</strong> Use "Delete all data" in the App settings to erase your food library, diary, saved meals, weigh-ins, goals and answers — deletions also propagate to iCloud sync. Uninstalling the App deletes all local data</li>
     <li><strong>Control iCloud sync:</strong> Turn sync off at any time in the App settings</li>
-    <li><strong>Opt out of personalized ads:</strong> Use the ATT prompt or device advertising settings to limit ad tracking</li>
+    <li><strong>Control Apple Health:</strong> Turn it off in the App settings or change permissions in your device settings</li>
+    <li><strong>Purchase data:</strong> Write to us (Section 19) with any question or request about the data RevenueCat holds for the App</li>
     <li><strong>Manage notifications:</strong> Enable or disable reminders in the App settings or device system settings</li>
     <li><strong>Manage subscriptions:</strong> View, modify, or cancel your subscription through your device's account settings</li>
-    <li><strong>Revoke permissions:</strong> Camera permission can be revoked at any time in device settings</li>
+    <li><strong>Revoke permissions:</strong> Camera, notification and Apple Health permissions can be revoked at any time in device settings</li>
 </ul>
 
-<h2>12. Notifications</h2>
+<h2>13. Notifications</h2>
 <p>
-    The App uses local notifications to remind you to log meals and to send occasional reminders to return to the App.
+    The App uses local notifications to remind you to log meals, to tell you when your weekly summary is ready, and to
+    send occasional reminders to return to the App.
     All notifications are generated locally on your device based on your logged data and goals; no data leaves your device
     for this purpose. Notification delivery depends on device permissions, battery status, and operating system restrictions.
     You can manage notification preferences within the App or through your device's system settings.
 </p>
 
-<h2>13. Children's Privacy</h2>
+<h2>14. Children's Privacy</h2>
 <p>
     The App does not knowingly collect personal data from children under 13 (or the applicable age in your jurisdiction).
     The App does not require any personal information to function. If you believe a child has provided personal data
     through a third-party service integrated in the App, please contact us.
 </p>
 
-<h2>14. International Users</h2>
+<h2>15. International Users</h2>
 <p>
     The App is available globally. If you are located in the European Economic Area (EEA), United Kingdom, or other
     regions with data protection laws, please note:
 </p>
 <ul>
-    <li>Your food and nutrition data is stored locally on your device and, optionally, in your own private iCloud storage — it is never transmitted to the developer</li>
-    <li>Third-party services (AdMob, RevenueCat, Open Food Facts, Apple) may transfer data internationally in accordance with their privacy policies</li>
-    <li>You have the right to access, correct, or delete your data at any time using the tools described in Section 11</li>
-    <li>The legal basis for data processing by third-party advertising services is your consent (via the ATT prompt or equivalent consent mechanisms)</li>
+    <li>Your food, nutrition and weight data is stored locally on your device and, optionally, in your own private iCloud storage — it is never transmitted to the developer</li>
+    <li>Third-party services (RevenueCat, Open Food Facts, Apple) may transfer data internationally in accordance with their privacy policies</li>
+    <li>You have the right to access, correct, or delete your data at any time using the tools described in Section 12</li>
+    <li>The legal basis for processing purchase data is providing the purchase you made; for Premium screen views, it is our legitimate interest in understanding how the offer works. Access to Apple Health is based on your consent, which you can withdraw at any time</li>
 </ul>
 
-<h2>15. Data Retention</h2>
+<h2>16. Data Retention</h2>
 <ul>
     <li><strong>Local data:</strong> Retained on your device until you delete it within the App or uninstall the App</li>
     <li><strong>iCloud data:</strong> Retained in your private iCloud database until you delete it (via "Delete all data" in the App or through your iCloud storage management)</li>
-    <li><strong>AdMob data:</strong> Retained according to Google's data retention policies</li>
+    <li><strong>Apple Health entries:</strong> Entries the App saved to Apple Health stay there until you delete them (via "Delete all data" while Apple Health is on in the App, or in the Health app)</li>
     <li><strong>RevenueCat data:</strong> Retained as long as needed to manage your purchases, plus any period required by applicable law</li>
 </ul>
 
-<h2>16. Health and Nutrition Disclaimer</h2>
+<h2>17. Health and Nutrition Disclaimer</h2>
 <p>
     Calorie Counter &amp; Food Log is not a medical device and does not provide medical, nutritional, or dietary advice, diagnosis,
     or treatment. Nutrition data may be inaccurate or incomplete, and calculated goals are generic estimates. Always consult a
@@ -323,14 +342,14 @@
     health outcomes resulting from the use of the App.
 </p>
 
-<h2>17. Changes to This Policy</h2>
+<h2>18. Changes to This Policy</h2>
 <p>
     We may update this Privacy Policy from time to time to reflect changes in our practices, third-party services, or
     applicable laws. Updates will be reflected by changing the "Last Updated" date above. We encourage you to review
     this Privacy Policy periodically. Continued use of the App after changes constitutes acceptance of the updated policy.
 </p>
 
-<h2>18. Contact Us</h2>
+<h2>19. Contact Us</h2>
 
 <div class="contact-info">
     <p>If you have any questions or concerns about this Privacy Policy or our data practices:</p>
